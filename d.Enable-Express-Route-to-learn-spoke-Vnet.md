@@ -38,3 +38,11 @@ Enable below two option
 
 ![image](https://github.com/user-attachments/assets/2120d0f5-dcd3-4763-a1b2-ec58bb1ab052)
 
+# Now spoke to spoke traffic is enabled
+
+At OCI end
+
+![image](https://github.com/user-attachments/assets/4445a28c-58be-4a87-a62f-e4da01005a01)
+
+
+At Azure end
