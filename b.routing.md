@@ -1,4 +1,4 @@
-# Hub and Soke VCN
+# Hub and Spoke VCN
 
 ![image](https://github.com/user-attachments/assets/de1c1876-ed23-445f-bf33-15e45babe0d5)
 
