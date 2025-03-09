@@ -33,3 +33,8 @@ Enable below two option
 
 ![image](https://github.com/user-attachments/assets/891d69f4-76fd-477e-888a-4c2df9d57195)
 
+
+# Its now reflecting in express route
+
+![image](https://github.com/user-attachments/assets/2120d0f5-dcd3-4763-a1b2-ec58bb1ab052)
+
