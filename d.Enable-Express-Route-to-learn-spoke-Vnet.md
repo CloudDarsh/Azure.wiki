@@ -22,8 +22,13 @@ Save the changes and try to save the virtual network peering again.
 enable yellow button
 ![image](https://github.com/user-attachments/assets/cf0ad505-8c28-4c47-9837-91ce4676bf8c)
 
+
+After enabling
+
+![image](https://github.com/user-attachments/assets/2e2b92c9-35b2-431a-9e31-cfa3a4234c9c)
+
 # At spoke side
 
-
+Enable below two option
 
 
