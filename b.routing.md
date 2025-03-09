@@ -12,6 +12,7 @@
 ![image](https://github.com/user-attachments/assets/1fa11f13-b62c-4553-8d20-ee97fd52300b)
 
 
-# Click on network interface
+# Click on network interface and check effective routes
 
-![image](https://github.com/user-attachments/assets/d6586188-26e4-49fc-87c3-a44823ca9f7a)
+![image](https://github.com/user-attachments/assets/92f5d291-950d-4b9f-bc46-a716fe264e82)
+
