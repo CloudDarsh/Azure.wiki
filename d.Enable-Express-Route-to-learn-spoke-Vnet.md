@@ -45,4 +45,5 @@ At OCI end
 ![image](https://github.com/user-attachments/assets/4445a28c-58be-4a87-a62f-e4da01005a01)
 
 
-At Azure end
+At Azure end{Spoke Vnet}
+![image](https://github.com/user-attachments/assets/f11b657e-66c1-4768-a0bb-7079c112962a)
