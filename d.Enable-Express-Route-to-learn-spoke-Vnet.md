@@ -47,3 +47,12 @@ At OCI end
 
 At Azure end{Spoke Vnet}
 ![image](https://github.com/user-attachments/assets/f11b657e-66c1-4768-a0bb-7079c112962a)
+
+
+At OCI End
+
+Add route for spoke subnet
+![image](https://github.com/user-attachments/assets/8a4c8bc4-4176-4e1f-a29a-8abac9e5223e)
+
+
+![image](https://github.com/user-attachments/assets/4d36358e-39b5-46d4-a824-d4f487d139cc)
