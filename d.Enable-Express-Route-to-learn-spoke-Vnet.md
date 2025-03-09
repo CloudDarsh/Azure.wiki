@@ -1,0 +1,23 @@
+# Current state
+
+![image](https://github.com/user-attachments/assets/c68ab68b-b134-4ef9-9ea4-8d36762801f5)
+
+
+Expressroute doesnot have spoke Vnet(172.2.x,x)
+
+![image](https://github.com/user-attachments/assets/0adbe8e7-5b55-4536-bb38-7343222da5b9)
+
+# Resolution Step 1
+To resolve this error, you need to ensure that the AllowGatewayTransit flag is set to true on the remote peering in the MainHub_VNet. This will allow the UseRemoteGateways flag to be set to true on the peering in the MainSpoke_VNet.
+
+Here's what you can do:
+
+Navigate to the MainHub_VNet in the Azure Portal.
+Locate the peering configuration for Mainhub_to_Mainspoke_Peering.
+Set the AllowGatewayTransit flag to true.
+Save the changes and try to save the virtual network peering again.
+
+![image](https://github.com/user-attachments/assets/af06f2a2-f8b8-4181-9462-2429e0ce747e)
+
+
+
