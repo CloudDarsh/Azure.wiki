@@ -7,7 +7,7 @@ Expressroute doesnot have spoke Vnet(172.2.x,x)
 
 ![image](https://github.com/user-attachments/assets/0adbe8e7-5b55-4536-bb38-7343222da5b9)
 
-# Resolution Step 1
+# Resolution Step 1{Hub vcn}
 To resolve this error, you need to ensure that the AllowGatewayTransit flag is set to true on the remote peering in the MainHub_VNet. This will allow the UseRemoteGateways flag to be set to true on the peering in the MainSpoke_VNet.
 
 Here's what you can do:
@@ -18,6 +18,12 @@ Set the AllowGatewayTransit flag to true.
 Save the changes and try to save the virtual network peering again.
 
 ![image](https://github.com/user-attachments/assets/af06f2a2-f8b8-4181-9462-2429e0ce747e)
+
+enable yellow button
+![image](https://github.com/user-attachments/assets/cf0ad505-8c28-4c47-9837-91ce4676bf8c)
+
+# At spoke side
+
 
 
 
